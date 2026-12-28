@@ -1,0 +1,4 @@
+*.html text eol=lf
+*.js text eol=lf
+*.nsi text eol=lf
+*.exe binary
